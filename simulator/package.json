@@ -1,0 +1,12 @@
+{
+  "name": "bushfire-simulator",
+  "version": "1.0.0",
+  "description": "Synthetic sensor payload simulator for the bushfire risk classifier",
+  "main": "simulator.js",
+  "scripts": {
+    "start": "node simulator.js",
+    "list": "node simulator.js --list"
+  },
+  "keywords": ["iot", "lorawan", "bushfire", "simulator"],
+  "license": "MIT"
+}

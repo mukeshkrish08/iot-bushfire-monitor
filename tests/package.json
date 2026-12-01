@@ -1,0 +1,13 @@
+{
+  "name": "bushfire-tests",
+  "version": "1.0.0",
+  "description": "Automated tests for the bushfire risk monitoring system",
+  "scripts": {
+    "test": "node classifier.test.js && node filter-env.test.js && node filter-soil.test.js",
+    "test:classifier": "node classifier.test.js",
+    "test:env": "node filter-env.test.js",
+    "test:soil": "node filter-soil.test.js"
+  },
+  "keywords": ["iot", "lorawan", "bushfire", "testing"],
+  "license": "MIT"
+}

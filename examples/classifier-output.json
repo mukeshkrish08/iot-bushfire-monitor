@@ -1,0 +1,21 @@
+{
+  "zone_id": "zone_01",
+  "bushfire_condition_score": 0.35,
+  "bushfire_risk_state": "elevated",
+  "risk_temp_score": 0,
+  "risk_humidity_score": 0,
+  "risk_soil_score": 1,
+  "top_risk_contributor": "soil_moisture",
+  "ground_dryness_warning": true,
+  "ground_dryness_warning_value": 1,
+  "ground_dryness_reason": "soil_moisture_below_5_pct",
+  "data_quality": "complete",
+  "data_quality_score": 0,
+  "system_health_state": "low",
+  "system_health_score": 1,
+  "env_present": true,
+  "soil_present": true,
+  "env_age_ms": 0,
+  "soil_age_ms": 871109,
+  "evaluated_at_ms": 1780652935756
+}

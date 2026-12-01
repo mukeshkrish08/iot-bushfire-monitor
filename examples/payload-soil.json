@@ -1,0 +1,25 @@
+{
+  "deviceInfo": {
+    "applicationName": "SOIL_APP",
+    "deviceName": "SOIL_SENSOR_01",
+    "devEui": "0000000000000000"
+  },
+  "fCnt": 60814,
+  "fPort": 2,
+  "object": {
+    "Bat": "3.338 V",
+    "TempC_DS18B20": "0.00 °C",
+    "conduct_SOIL": "2 uS/cm",
+    "temp_SOIL": "20.02 °C",
+    "water_SOIL": "4.29 %",
+    "Sensor_flag": 1,
+    "Interrupt_flag": 0
+  },
+  "rxInfo": [
+    {
+      "gatewayId": "gateway_primary_placeholder",
+      "rssi": -108,
+      "snr": 2.5
+    }
+  ]
+}

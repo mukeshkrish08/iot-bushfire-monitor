@@ -1,0 +1,12 @@
+{
+  "name": "bushfire-iot-monitor",
+  "version": "1.0.0",
+  "description": "LoRaWAN bushfire precursor monitoring system with weighted risk classifier",
+  "scripts": {
+    "test": "cd tests && npm test",
+    "simulate": "cd simulator && node simulator.js",
+    "simulate:list": "cd simulator && node simulator.js --list"
+  },
+  "keywords": ["lorawan", "iot", "bushfire", "node-red", "influxdb", "grafana"],
+  "license": "MIT"
+}
